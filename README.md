@@ -17,13 +17,6 @@
 
 I am a software engineer who builds SaaS products and ERP systems. Most of my work is Laravel (PHP) APIs paired with Next.js (TypeScript) frontends. I run Blappe, which sells software development, digital and business support, and creative services. I also lead AWS User Group Zambales, a community I recently founded.
 
-My recent code is a set of Next.js 16 and React 19 apps in strict TypeScript, with Tailwind CSS and Postgres or MySQL behind them. A few habits show up across them.
-
-- **Authorization on the server.** Role checks run in server code. Frontend redirects only route users.
-- **Records that cannot drift.** In QPoint, loyalty balances come from an append-only ledger, and earn and redeem requests are idempotent.
-- **Tests and monitoring.** I use Vitest and Playwright for tests and Sentry for error tracking.
-- **Enforced structure.** ESLint rules stop components from querying the database and stop features from importing each other's internals.
-
 <br/>
 
 ## Projects
