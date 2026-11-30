@@ -13,6 +13,33 @@
 
 <br/>
 
+## About me
+
+I am a software engineer who builds SaaS products and ERP systems. Most of my work is Laravel (PHP) APIs paired with Next.js (TypeScript) frontends. I run Blappe, which sells software development, digital and business support, and creative services. I also lead AWS User Group Zambales, a community I founded recently.
+
+My recent code is a set of Next.js 16 and React 19 apps in strict TypeScript, with Tailwind CSS and Postgres or MySQL behind them. A few habits show up across all of them.
+
+- **Authorization on the server.** Role checks run in server code. Frontend redirects only route users.
+- **Records that cannot drift.** In QPoint, loyalty balances come from an append-only ledger, and earn and redeem requests are idempotent.
+- **Tests and monitoring.** I use Vitest and Playwright for tests and Sentry for error tracking.
+- **Enforced structure.** ESLint rules stop components from querying the database directly and stop features from importing each other's internals.
+
+### Products I am building
+
+| Product | What it does | Built with |
+| --- | --- | --- |
+| [QPoint Rewards](https://qpointrewards.com) | Loyalty and membership for cafes and local merchants in the Philippines. Customers save a pass in Apple Wallet or Google Wallet with no app install, and staff award stamps by scanning. Includes merchant and staff dashboards, a scoped permission engine and tiered pricing. | Next.js 16, Prisma, PostgreSQL, Sentry, Docker |
+| Stafify | An ERP suite moving from Laravel Blade views to a Next.js frontend on the existing Laravel API. Modules cover HR, accounting and finance (budgeting, costing, banking), CRM and purchasing, plus a QR clock-in, kiosk and e-signing flows. A separate Next.js marketing site covers Formaker. | Next.js, Laravel API, Zustand, Radix UI, Sentry, Vitest |
+| [Blappe](https://blappe.com) | The company website for my startup, with service pages, team, careers, case work, SEO metadata and a contact form. | Next.js, Nodemailer, next-themes |
+| GymRecos | A gym discovery and review platform. It has structured reviews, equipment and pricing data, gym comparison, check-ins, owner dashboards, moderation and a PWA. | Next.js, Prisma, Supabase, Better Auth, Google Maps |
+| AWS Pickleball Connect | A companion site for a community pickleball meetup. Attendees sign in with Google and follow brackets, schedules and results. Organizers run the event from one page. It is not an official AWS product. | Next.js, Auth.js, AWS Lambda, DynamoDB, AWS SAM |
+| [AWS User Group Zambales](https://facebook.com/awsugzambales) site | The community site for events, announcements and contact. | Next.js 16, Tailwind CSS 4, shadcn/ui |
+| Fitformotion | An earlier fitness app with workout routines, coach and member roles, and AI features. | Next.js, Clerk, Prisma, TensorFlow.js, OpenAI |
+
+I also write and run my own infrastructure on AWS, GCP, Docker, Vercel, Supabase and Cloudflare, and I am working toward deeper AWS skills through the user group.
+
+<br/>
+
 ## Projects
 
 <table>
